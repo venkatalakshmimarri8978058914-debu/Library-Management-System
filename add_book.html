@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+/* 🔥 Background Image */
+body {
+    background: url("/static/bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Form box */
+.form-box {
+    width: 400px;
+    margin: 80px auto;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Button */
+button {
+    background: #1e73be;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+}
+</style>
+
+<div class="form-box">
+
+<h2>Add Book 📚</h2>
+
+<form method="POST">
+<input name="name" placeholder="Book Name" required>
+<input name="author" placeholder="Author Name" required>
+<input name="quantity" type="number" placeholder="Quantity" required>
+<button>Add Book</button>
+</form>
+
+</div>
+
+{% endblock %}

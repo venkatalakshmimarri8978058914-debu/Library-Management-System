@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- 🔴 Logout top-right -->
+<div style="display:flex; justify-content:end; margin-top:15px;">
+    <a href="/" class="btn btn-danger">Logout</a>
+</div>
+
+<div class="row card-container text-center">
+
+<div class="col-md-3 mb-4">
+<a href="/add_book">
+<div class="card-box">
+<img src="https://cdn-icons-png.flaticon.com/512/29/29302.png" width="60"><br><br>
+Add Book
+</div>
+</a>
+</div>
+
+<div class="col-md-3 mb-4">
+<a href="/issue_book">
+<div class="card-box">
+<img src="https://cdn-icons-png.flaticon.com/512/3145/3145765.png" width="60"><br><br>
+Issue Book
+</div>
+</a>
+</div>
+
+<div class="col-md-3 mb-4">
+<a href="/view_issued">
+<div class="card-box">
+<img src="https://cdn-icons-png.flaticon.com/512/833/833314.png" width="60"><br><br>
+Issued Books
+</div>
+</a>
+</div>
+
+<div class="col-md-3 mb-4">
+<a href="/view_books">
+<div class="card-box">
+<img src="https://cdn-icons-png.flaticon.com/512/2232/2232688.png" width="60"><br><br>
+View Books
+</div>
+</a>
+</div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="mt-4 mb-3">📖 Issued Books</h2>
+
+<table class="table table-bordered table-striped table-hover text-center">
+
+<thead class="table-dark">
+<tr>
+<th>ID</th>
+<th>Student Name</th>
+<th>Book Name</th>
+</tr>
+</thead>
+
+<tbody>
+{% for row in data %}
+<tr>
+<td>{{ row.id }}</td>
+<td>{{ row.student_name }}</td>
+<td>{{ row.book_name }}</td>
+</tr>
+{% endfor %}
+</tbody>
+
+</table>
+
+{% endblock %}

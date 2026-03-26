@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="mt-4 mb-3">📚 Books List</h2>
+
+<table class="table table-bordered table-striped table-hover text-center">
+
+<thead class="table-dark">
+<tr>
+<th>ID</th>
+<th>Book Name</th>
+<th>Author</th>
+<th>Total</th>
+<th>Available</th>
+</tr>
+</thead>
+
+<tbody>
+{% for b in books %}
+<tr>
+<td>{{ b.id }}</td>
+<td>{{ b.book_name }}</td>
+<td>{{ b.author }}</td>
+<td>{{ b.quantity }}</td>
+<td>{{ b.available }}</td>
+</tr>
+{% endfor %}
+</tbody>
+
+</table>
+
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Issue Book</h2>
+
+<form method="POST">
+<input name="student" placeholder="Student Name"><br><br>
+
+<select name="book_id">
+{% for b in books %}
+<option value="{{ b.id }}">
+{{ b.book_name }} ({{ b.available }})
+</option>
+{% endfor %}
+</select><br><br>
+
+<button>Issue</button>
+</form>
+
+{% endblock %}
